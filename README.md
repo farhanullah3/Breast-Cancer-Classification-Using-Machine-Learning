@@ -80,7 +80,7 @@ Visualizations included:
 
 ## 🔗 Links
 - [Kaggle Notebook](https://www.kaggle.com/code/farhankhanmarwat/breast-cancer-classification-using-ml)  
-- [Portfolio / LinkedIn](https://www.linkedin.com/in/farhan-ullah-441a85335/)  
+- [LinkedIn](https://www.linkedin.com/in/farhan-ullah-441a85335/)  
 
 ---
 
@@ -94,5 +94,5 @@ Visualizations included:
 ---
 
 ## 📌 Author
-**Farhan Qasim**  
+**Farhan Ullah**  
 - Aspiring Medical AI researcher  
